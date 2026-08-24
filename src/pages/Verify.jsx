@@ -130,7 +130,7 @@ export default function Verify() {
         justifyContent: 'center',
         gap: '5px'
       }}>
-        🔒 SECURE DIGITAL CERTIFICATE PATH // ID: {playerRecord.id}
+        🔒 OFFICIAL GAMPERIUM RECORD // ID: {playerRecord.id}
       </div>
     </div>
   );

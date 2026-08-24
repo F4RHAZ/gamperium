@@ -9,8 +9,15 @@
   {
     "id": "GamperiumGL-2026-07002",
     "name": "Mike Julius",
-    "game": "Call of Duty Cold war",
-    "difficulty": "regular",
+    "game": "Call of Duty: Black Ops Cold War",
+    "difficulty": "Regular",
     "date": "2026-07-08"
+  },
+  {
+    "id": "GamperiumGL-2026-08023",
+    "name": "John Jerry Msambwa",
+    "game": "Grand Theft Auto V",
+    "difficulty": "Regular",
+    "date": "2026-08-23"
   }
 ]
