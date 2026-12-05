@@ -40,6 +40,13 @@
     "game": "It Takes Two",
     "difficulty": "Game Difficulty",
     "date": "2026-12-02"
+  },
+  {
+    "id": "GamperiumGL-2026-0909",
+    "name": "Joshua Andrea",
+    "game": "Prototype 2",
+    "difficulty": "Normal",
+    "date": "2026-09-09"
   }
 
 ]
