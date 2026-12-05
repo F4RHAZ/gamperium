@@ -26,5 +26,20 @@
     "game": "Mad Max",
     "difficulty": "Game Flow",
     "date": "2026-08-27"
+  },
+  {
+    "id": "GamperiumGL-2026-12002",
+    "name": "Inosenti Shafraeli",
+    "game": "It Takes Two",
+    "difficulty": "Game Difficulty",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "GamperiumGL-2026-12002-1",
+    "name": "Gaspa Endu",
+    "game": "It Takes Two",
+    "difficulty": "Game Difficulty",
+    "date": "2026-12-02"
   }
+
 ]
