@@ -47,6 +47,27 @@
     "game": "Prototype 2",
     "difficulty": "Normal",
     "date": "2026-09-09"
+  },
+  {
+    "id": "GamperiumGL-2026-1207",
+    "name": "Joshua Andrea",
+    "game": "Sleeping Dogs",
+    "difficulty": "Game Difficulty",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "GamperiumGL-2026-1210",
+    "name": "Edwin Edison Mkoma",
+    "game": "A Way Out",
+    "difficulty": "Game Difficulty",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "GamperiumGL-2026-1210-1",
+    "name": "Antony Gizebo Nyirizi",
+    "game": "A Way Out",
+    "difficulty": "Game Difficulty",
+    "date": "2026-12-10"
   }
 
 ]
